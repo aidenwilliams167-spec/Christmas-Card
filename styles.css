@@ -37,7 +37,8 @@ body{
 
 .middle a:visited{
   background-color: green;
-  
+  border: 2px solid #00cc00;
+
 }
 
 .middle a:hover{
