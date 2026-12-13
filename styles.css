@@ -4,7 +4,7 @@ body{
   background-color: crimson; 
   margin: 39px;
   Padding: 20px;
-  
+  min-height: auto;
 }
 
 .middle{
