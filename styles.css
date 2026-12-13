@@ -84,12 +84,14 @@ background-color: crimson;
     margin: 20px auto;
     padding: 20px;
     max-width: 600px;
+  position:absolute;
   visibility: hidden;
   opacity: 0;
   transition: opacity 0.5s ease;
 }
 
 #wrongchoice:target {
+  position:relative;
   visibility: visible;
   opacity: 1;
 }
